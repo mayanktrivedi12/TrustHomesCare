@@ -45,12 +45,12 @@ const EquipmentCard = ({ equipment, onViewDetails, onBookNow }) => {
         </p>
 
         <div className="mt-auto pt-4 border-t border-border">
-          <div className="flex items-baseline gap-2 mb-3">
+          {/* <div className="flex items-baseline gap-2 mb-3">
             <span className="text-2xl md:text-3xl font-bold text-primary">
-              ${equipment?.rentalPrice}
+              ₹{equipment?.rentalPrice}
             </span>
             <span className="text-sm text-muted-foreground">/month</span>
-          </div>
+          </div> */}
 
           <div className="flex gap-2">
             <Button

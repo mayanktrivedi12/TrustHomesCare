@@ -25,10 +25,10 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: 'Facebook', label: 'Facebook', url: '#' },
+    { icon: 'Facebook', label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61575264453435' },
     { icon: 'Twitter', label: 'Twitter', url: '#' },
     { icon: 'Linkedin', label: 'LinkedIn', url: '#' },
-    { icon: 'Instagram', label: 'Instagram', url: '#' }
+    { icon: 'Instagram', label: 'Instagram', url: 'https://www.facebook.com/profile.php?id=61575264453435' }
   ];
 
   return (
@@ -48,6 +48,8 @@ const Footer = () => {
                 <a
                   key={social?.label}
                   href={social?.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={social?.label}
                   className="w-9 h-9 rounded-md bg-gray-100 hover:bg-blue-600 hover:text-white flex items-center justify-center transition-colors text-gray-700"
                 >

@@ -365,7 +365,7 @@ const BookingModal = ({ isOpen, onClose, service, professional }) => {
                   </div>
 
                   <div className="pt-3 border-t border-border">
-                    <div className="flex items-center justify-between">
+                    {/* <div className="flex items-center justify-between">
                       <span className="text-sm text-muted-foreground">
                         Consultation Fee:
                       </span>
@@ -375,7 +375,7 @@ const BookingModal = ({ isOpen, onClose, service, professional }) => {
                           ? professional?.consultationFee
                           : service?.price}
                       </span>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
 

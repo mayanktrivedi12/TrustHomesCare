@@ -67,15 +67,15 @@ const ServiceCard = ({ service, onBookNow }) => {
         </div>
 
         <div className="flex items-center justify-between pt-4 border-t border-border">
-          <div>
+          {/* <div>
             <p className="text-xs text-muted-foreground">Starting from</p>
             <p className="text-xl md:text-2xl font-bold text-primary font-cta">
-              ${service?.price}
+              ₹{service?.price}
               <span className="text-sm text-muted-foreground font-normal">
                 /visit
               </span>
             </p>
-          </div>
+          </div> */}
           <Button
             variant="default"
             size="default"

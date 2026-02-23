@@ -26,7 +26,7 @@ const CTASection = () => {
       icon: 'Phone',
       title: 'Emergency Support',
       description: 'Available 24/7',
-      action: () => window.location.href = 'tel:1-800-CARE-NOW'
+      action: () => window.location.href = 'tel:9118899850'
     }
   ];
 
@@ -102,10 +102,10 @@ const CTASection = () => {
                 fullWidth
                 iconName="MessageCircle"
                 iconPosition="left"
-                onClick={() => console.log('Start chat')}
+                onClick={() => window.open('https://wa.me/919118899850', '_blank')}
                 className="bg-white text-primary hover:bg-white/90 shadow-lg"
               >
-                Chat with Care Coordinator
+                Chat on Whatsapp
               </Button>
               <Button
                 variant="outline"
@@ -113,10 +113,10 @@ const CTASection = () => {
                 fullWidth
                 iconName="Phone"
                 iconPosition="left"
-                onClick={() => window.location.href = 'tel:1-800-CARE-NOW'}
+                onClick={() => window.location.href = 'tel:9118899850'}
                 className="border-2 border-white text-white hover:bg-white/10"
               >
-                Call 1-800-CARE-NOW
+                Call 9118899850
               </Button>
               <Button
                 variant="outline"
@@ -124,7 +124,7 @@ const CTASection = () => {
                 fullWidth
                 iconName="Mail"
                 iconPosition="left"
-                onClick={() => window.location.href = 'mailto:support@trusthomecare.com'}
+                onClick={() => window.location.href = 'mailto:official@trusthomescare.com'}
                 className="border-2 border-white text-white hover:bg-white/10"
               >
                 Email Our Team

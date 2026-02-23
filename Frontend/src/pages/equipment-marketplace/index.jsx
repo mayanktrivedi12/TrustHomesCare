@@ -55,7 +55,7 @@ const [showBookingForm, setShowBookingForm] = useState(false);
       name: 'Premium Electric Wheelchair',
       description: 'Advanced mobility solution with joystick control, adjustable seating, and long-lasting battery for indoor and outdoor use.',
       category: 'mobility',
-      image: 'https://images.pexels.com/photos/7551662/pexels-photo-7551662.jpeg',
+      image: 'https://images.unsplash.com/photo-1615506313305-e61daaa8cdcb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       imageAlt: 'Modern electric wheelchair with black cushioned seat and joystick control in bright medical facility',
       gallery: [
         'https://images.pexels.com/photos/7551662/pexels-photo-7551662.jpeg',
@@ -101,7 +101,7 @@ const [showBookingForm, setShowBookingForm] = useState(false);
       name: 'Portable Oxygen Concentrator',
       description: 'Lightweight and quiet oxygen therapy device with continuous and pulse flow modes, perfect for active lifestyles.',
       category: 'respiratory',
-      image: 'https://images.unsplash.com/photo-1631549916768-4119b2e5f926',
+      image: 'https://images.unsplash.com/photo-1601992342430-9dbef88d85fc?q=80&w=844&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       imageAlt: 'Compact white portable oxygen concentrator with digital display and carrying handle on medical table',
       gallery: [
         'https://images.unsplash.com/photo-1631549916768-4119b2e5f926',
@@ -147,7 +147,7 @@ const [showBookingForm, setShowBookingForm] = useState(false);
       name: 'Hospital Bed with Adjustable Features',
       description: 'Full-electric hospital bed with head and foot adjustment, side rails, and comfortable medical-grade mattress.',
       category: 'daily-living',
-      image: 'https://images.pexels.com/photos/7659567/pexels-photo-7659567.jpeg',
+      image: 'https://plus.unsplash.com/premium_photo-1767753670679-f2217e28c8ca?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       imageAlt: 'Modern adjustable hospital bed with white linens and metal side rails in clean medical room',
       gallery: [
         'https://images.pexels.com/photos/7659567/pexels-photo-7659567.jpeg',
@@ -331,7 +331,7 @@ const [showBookingForm, setShowBookingForm] = useState(false);
       name: 'Nebulizer Compressor System',
       description: 'Compact and efficient nebulizer for respiratory treatments with fast medication delivery and quiet operation.',
       category: 'respiratory',
-      image: 'https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg',
+      image: 'https://5.imimg.com/data5/SELLER/Default/2021/9/WF/TB/CF/137923857/untitled-1000x1000.png',
       imageAlt: 'White compact nebulizer machine with mask and tubing on medical examination table',
       gallery: [
         'https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg',

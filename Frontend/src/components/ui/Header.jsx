@@ -28,9 +28,9 @@ const Header = () => {
 
   const navigationItems = [
     { path: '/homepage', label: 'Home', icon: 'Home' },
-    { path: '/about', label: 'About', icon: 'Info' },
     { path: '/services-booking', label: 'Services', icon: 'Calendar', hasDropdown: true },
-    { path: '/equipment-marketplace', label: 'Equipment', icon: 'ShoppingCart' }
+    { path: '/equipment-marketplace', label: 'Equipment', icon: 'ShoppingCart' },
+    { path: '/about', label: 'About', icon: 'Info' },
   ];
 
   const isActivePath = (path) => location?.pathname === path;

@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 import Image from '../../../components/AppImage';
+import review1 from '../../../assets/testimonials/review.jpeg'
+// import review2 from '../../../assets/testimonials/review.jpeg'
+// import review3 from '../../../assets/testimonials/review.jpeg'
+// import review4 from '../../../assets/testimonials/review.jpeg'
 
 const TestimonialsSection = () => {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
@@ -10,7 +14,7 @@ const TestimonialsSection = () => {
       id: 1,
       name: 'Sarah Mitchell',
       role: 'Family Caregiver',
-      image: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg',
+      image: review1,
       imageAlt: 'Professional woman with warm smile wearing light blue cardigan in bright indoor setting with natural lighting',
       rating: 5,
       text: 'TrustHomeCare has been a lifesaver for our family. When my mother needed post-surgery care, their nurses were professional, compassionate, and incredibly skilled. The equipment rental process was seamless, and everything was delivered and set up the same day. I can\'t recommend them enough.',
@@ -21,7 +25,7 @@ const TestimonialsSection = () => {
       id: 2,
       name: 'Dr. Michael Chen',
       role: 'Healthcare Professional',
-      image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d',
+      image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d' /*review2*/ ,
       imageAlt: 'Asian male doctor in white medical coat with stethoscope standing in modern hospital corridor with professional demeanor',
       rating: 5,
       text: 'As a physician, I appreciate the flexibility TrustHomeCare offers. I can provide quality care to patients in their homes on my schedule. The platform handles all the logistics, insurance verification, and scheduling, allowing me to focus on what I do best—caring for patients.',
@@ -32,7 +36,7 @@ const TestimonialsSection = () => {
       id: 3,
       name: 'Robert Thompson',
       role: 'Patient',
-      image: 'https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg',
+      image: 'https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg' /*review3*/,
       imageAlt: 'Middle-aged man with gray beard wearing casual navy sweater smiling warmly in outdoor natural setting',
       rating: 5,
       text: 'Managing my chronic condition became so much easier with TrustHomeCare. The medical equipment I needed was delivered quickly, and the physical therapist who visits twice a week has made a tremendous difference in my recovery. The entire team treats me like family.',
@@ -43,7 +47,7 @@ const TestimonialsSection = () => {
       id: 4,
       name: 'Jennifer Rodriguez',
       role: 'Family Caregiver',
-      image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg',
+      image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg' /*review4*/,
       imageAlt: 'Hispanic woman with long dark hair wearing professional attire with confident smile in modern office environment',
       rating: 5,
       text: 'When my father was discharged from the hospital, I was overwhelmed with all the care requirements. TrustHomeCare coordinated everything—from the hospital bed and oxygen equipment to daily nursing visits. Their 24/7 support gave me peace of mind knowing help was always available.',

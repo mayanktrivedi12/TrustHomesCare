@@ -81,11 +81,11 @@ const EquipmentModal = ({ equipment, onClose, onBookNow }) => {
                 />
               )}
 
-              <div className="bg-primary/10 rounded-lg p-4 mb-4">
+              {/* <div className="bg-primary/10 rounded-lg p-4 mb-4">
                 <span className="text-3xl font-bold text-primary">
                   ${calculateTotal()}
                 </span>
-              </div>
+              </div> */}
 
               <div className="flex flex-col gap-3">
                 <Button
